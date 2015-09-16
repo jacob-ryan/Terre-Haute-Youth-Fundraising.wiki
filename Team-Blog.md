@@ -16,6 +16,7 @@ This was partially a result of the "Scrum of Scrums" organization that we used, 
 <h4>David</h4>
 
 <h4>Greg</h4>
+In my Junior Project, I was on the QA team but because I did not fully understand what I was suppose to do and I did not communicate with others well nothing went very well.
 
 <h4>Zach</h4>
 In my Junior Project, I was on the Web team for the development of the Share application.  One major drawback that we suffered from was that the teams did not communicate about how to design the application and so the web, android and iOS applications all looked very different.
