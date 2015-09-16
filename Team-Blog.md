@@ -21,3 +21,5 @@ This was partially a result of the "Scrum of Scrums" organization that we used, 
 In my Junior Project, I was on the Web team for the development of the Share application.  One major drawback that we suffered from was that the teams did not communicate about how to design the application and so the web, android and iOS applications all looked very different.
 
 On the other hand, our team was fairly efficient with our work.  Very early on, one of our teammates wrote a middle layer for the database calls that wrapped the logic up into the functions.  This made it very easy to add different functions into the layer and pass the call along to the function with the logic for making the call.  It turned a 5-6 line process for every call into a one line call. So, that made our lives a whole lot easier.
+
+All in all, one important thing for senior project is to make sure that it looks the same (and good) on multiple different browsers for both mobile and non-mobile versions.
