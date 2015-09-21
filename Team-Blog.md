@@ -14,6 +14,7 @@ However, this didn't work as well as expected because teams consistently would n
 This was partially a result of the "Scrum of Scrums" organization that we used, which was too loose/relaxed for 30 students.  The lack of accountability of individual members resulted in delays for teams at different times.  Since Senior Project will consist of only 4 members, I believe an agile, Scrum-like process could be successful.  Nonetheless, we will need to come up with specific deliverables for each team member, for which they will be held accountable.
 
 <h4>David</h4>
+In my junior project class I was on the android development team. I was pretty new to the development environment so it took a while for me to get accustomed to my new surroundings.  I eventually became familiar with everything but it felt like I had to make up ground to account for the introduction stage. Working together to learn made the process easier and eventually the team worked together to finish the product. 
 
 <h4>Greg</h4>
 In my Junior Project, I was on the QA team but because I did not fully understand what I was suppose to do and I did not communicate with others well nothing went very well.
