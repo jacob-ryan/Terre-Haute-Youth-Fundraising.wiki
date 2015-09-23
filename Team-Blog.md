@@ -4,7 +4,7 @@ As required by Dr. Chenoweth, this page will contain the common blog for our tea
 Today our team met in person to complete the set up tasks, including setting up our GitHub repo, Trello board, meeting times, and getting in contact with our client.
 <hr>
 <h2>9/15/15</h2>
-Assignment:  Reflect on your experiences throughout Junior Project last year.  Discuss what worked well and what didn't, and what you will do differently for Senior Project.
+<i>Assignment:  Reflect on your experiences throughout Junior Project last year.  Discuss what worked well and what didn't, and what you will do differently for Senior Project.</i>
 
 <h4>Jacob</h4>
 During Junior Project, I was part of the Platform team that was responsible for maintain the database and web API.  This was used by the three front-end teams (Web, iOS, and Android), and also integrated with the Business Logic team, so we often had to coordinate with all the other teams.  To manage this, we documented our web API on our GitHub wiki, which described each available call, the parameters or data it required, and the data returned.
@@ -25,3 +25,16 @@ In my Junior Project, I was on the Web team for the development of the Share app
 On the other hand, our team was fairly efficient with our work.  Very early on, one of our teammates wrote a middle layer for the database calls that wrapped the logic up into the functions.  This made it very easy to add different functions into the layer and pass the call along to the function with the logic for making the call.  It turned a 5-6 line process for every call into a one line call. So, that made our lives a whole lot easier.
 
 All in all, one important thing for senior project is to make sure that it looks the same (and good) on multiple different browsers for both mobile and non-mobile versions.
+<hr>
+<h2>9/23/2015</h2>
+<i>Assignment:  Reflect on how things are going with your project and your interactions with the client, including things that have worked well (or not) to gather information.</i>
+
+During the past couple of weeks, our project has moved forward substantially.  We have began regular meetings with our client every two weeks, meeting in the library conference room last Wednesday.  We met with Holly and Lindsey for the first time, and were able to get a high level introduction to the project.
+
+For the duration of the meeting, Zach, Greg, and I sat with our phone and laptops, respectively, taking notes.  Holly and Lindsey, meanwhile, used a paper and pen, and also brought along sample documents for us to review.  Having example forms and event descriptions were very useful in understanding the kind of information we would need to collect from users.  We discussed the basic environment of the site, asking whether it would need to integrate with an existing site or run on an existing server.  We discovered that they had no such requirements, and were instead open to new options (so we chose a cloud service, Azure).  Then we asked about basic design, such as having a home page with large links for each event.  Again, they didn't have set, pre-conceived opinions, so it was nice to have flexibility with our solution.
+
+These questions continued, with Holly giving us descriptions of the events and discussing individual forms.  We eventually moved into more (subtly) technical questions, such as user account creation, expected number of users, integration with third-part services (e.g. PayPal), and so on.  Here it was important to reference our meeting agenda to make sure we asked necessary questions.  For this meeting I primarily took notes and later expanded/revised them and e-mailed them to the group.  This was useful in capturing the details discussed during the meeting, and documenting things for group members who weren't available, such as David who was attending the Career Fair.
+
+In all, the discussion with our clients was very friendly, enthusiastic, and productive.  Holly and Lindsey seemed to be in agreement about what they wanted, were very open to suggestions, and were helpful with information.  And although neither was very technically-oriented, we were able to ask detailed and understandable questions, gathering useful technical requirements.
+
+At the end of the meeting, we discussed meeting again in two weeks.  At that time, we hope to have a working demo on a live site to show the clients.  We look forward to meeting with them again and gathering additional feedback.
