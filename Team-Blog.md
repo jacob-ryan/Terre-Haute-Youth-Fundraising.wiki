@@ -41,3 +41,4 @@ At the end of the meeting, we discussed meeting again in two weeks.  At that tim
 
 <hr>
 <h2>11/1/15</h2>
+So far our team has worked mostly individually creating web pages that will be integrated together at a later date. This has worked well thus far but it is possible that could change when integration starts. In order to do this strategy we must rely on each person completing his work and following pre-discussed criteria. As the term has progressed we have grown better at communicating within our group and with the client to answer questions as quickly and efficiently as possible. Our strategy is still currently to work individually on parts that don't relate with one another while testing our own code. This will then be integrated, connected to the back end, and tested again until product is finished.      
