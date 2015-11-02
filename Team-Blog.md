@@ -38,3 +38,6 @@ These questions continued, with Holly giving us descriptions of the events and d
 In all, the discussion with our clients was very friendly, enthusiastic, and productive.  Holly and Lindsey seemed to be in agreement about what they wanted, were very open to suggestions, and were helpful with information.  And although neither was very technically-oriented, we were able to ask detailed and understandable questions, gathering useful technical requirements.
 
 At the end of the meeting, we discussed meeting again in two weeks.  At that time, we hope to have a working demo on a live site to show the clients.  We look forward to meeting with them again and gathering additional feedback.
+
+<hr>
+<h2>11/1/15</h2>
