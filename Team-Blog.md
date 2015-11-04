@@ -38,7 +38,17 @@ These questions continued, with Holly giving us descriptions of the events and d
 In all, the discussion with our clients was very friendly, enthusiastic, and productive.  Holly and Lindsey seemed to be in agreement about what they wanted, were very open to suggestions, and were helpful with information.  And although neither was very technically-oriented, we were able to ask detailed and understandable questions, gathering useful technical requirements.
 
 At the end of the meeting, we discussed meeting again in two weeks.  At that time, we hope to have a working demo on a live site to show the clients.  We look forward to meeting with them again and gathering additional feedback.
-
 <hr>
 <h2>11/1/15</h2>
-So far our team has worked mostly individually creating web pages that will be integrated together at a later date. This has worked well thus far but it is possible that could change when integration starts. In order to do this strategy we must rely on each person completing his work and following pre-discussed criteria. As the term has progressed we have grown better at communicating within our group and with the client to answer questions as quickly and efficiently as possible. Our strategy is still currently to work individually on parts that don't relate with one another while testing our own code. This will then be integrated, connected to the back end, and tested again until product is finished.      
+<i>Topic:  Team process and reflection.</i>
+
+So far our team has worked mostly individually creating web pages that will be integrated together at a later date. This has worked well thus far but it is possible that could change when integration starts. In order to do this strategy we must rely on each person completing his work and following pre-discussed criteria. As the term has progressed we have grown better at communicating within our group and with the client to answer questions as quickly and efficiently as possible. Our strategy is still currently to work individually on parts that don't relate with one another while testing our own code. This will then be integrated, connected to the back end, and tested again until product is finished.
+<hr>
+<h2>11/4/15</h2>
+<i>Topic:  Previous client meeting.</i>
+
+Our last client meeting occurred this past Friday, in the library conference room.  Holly was present with all members of our group, although Lindsey was unavailable.  During this meeting Greg, Zach, and David demoed the HTML prototypes of their mockups.  Holly seemed happy with what she saw, although she didn't have much feedback.
+
+Then, I quickly showed her how to log in to the Azure management portal (providing the credentials for her records).  I briefly showed her how easy it was to scale the web services for higher demand before/during events, and told her we would prepare an instruction document with details.  She mentioned that Lindsey would be the one managing the site, so this should be very helpful for her in the future.
+
+The group also discussed some confusion we still had about how individuals would be registered for the Bowling event (both with companies and separate).  After some discussion, we were able to get a better understanding of the requirements.  We're currently in a good position to begin refining our prototypes and integrating them together (for our next demonstration).
