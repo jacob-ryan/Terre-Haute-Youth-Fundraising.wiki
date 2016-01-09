@@ -54,5 +54,9 @@ Then, I quickly showed her how to log in to the Azure management portal (providi
 The group also discussed some confusion we still had about how individuals would be registered for the Bowling event (both with companies and separate).  After some discussion, we were able to get a better understanding of the requirements.  We're currently in a good position to begin refining our prototypes and integrating them together (for our next demonstration).
 
 <hr>
-<h2>11/4/15</h2>
+<h2>1/9/15</h2>
 <i>Topic: Client meeting 12/19/2015.</i>
+
+Our last client meeting was the Friday before Christmas break, in the library conference room.  Holly was present with all members of our group, although Lindsey was unavailable. This meeting was relatively short as we were all eager for break to begin. During this meeting we demo-ed to Holly how some of the previously shown mock-ups were now being linked together. We also discussed possible participants for testing. She informed us that she would probably be able to find some others around the office to walk through the website and give us feedback. 
+
+The final point of the meeting was attempting to schedule the next. Our meeting times are getting a little erratic and change fairly often due conflicts in everyone's calendar, with the close breaks not helping the situation. As of right now we are schedule for out next meeting with Holly on January 14. Our currently plans for that meeting are to be able to show creating new users, logging in, and a more linked together/completed forums system. 
