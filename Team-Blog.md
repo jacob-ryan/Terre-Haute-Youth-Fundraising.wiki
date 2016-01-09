@@ -52,3 +52,7 @@ Our last client meeting occurred this past Friday, in the library conference roo
 Then, I quickly showed her how to log in to the Azure management portal (providing the credentials for her records).  I briefly showed her how easy it was to scale the web services for higher demand before/during events, and told her we would prepare an instruction document with details.  She mentioned that Lindsey would be the one managing the site, so this should be very helpful for her in the future.
 
 The group also discussed some confusion we still had about how individuals would be registered for the Bowling event (both with companies and separate).  After some discussion, we were able to get a better understanding of the requirements.  We're currently in a good position to begin refining our prototypes and integrating them together (for our next demonstration).
+
+<hr>
+<h2>11/4/15</h2>
+<i>Topic: Client meeting 12/19/2015.</i>
