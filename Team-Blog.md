@@ -62,7 +62,7 @@ Our last client meeting was the Friday before Christmas break, in the library co
 The final point of the meeting was attempting to scheduled the next. Our meeting times are getting a little erratic and change fairly often due conflicts in everyone's calendar, with the close breaks not helping the situation. As of right now we are schedule for out next meeting with Holly on January 14. Our current plans for that meeting are to be able to show creating new users, logging in, and a more linked together/completed forums system. 
 
 <hr>
-<h2>1/9/15</h2>
+<h2>1/16/15</h2>
 <i>Topic: Client meeting 1/14/2016.</i>
 
 Our client meeting this week consisted of demo-ing the site to our clients. We showed the log in and sign up functionality as well working page navigation. They seemed pleased with the progress and we spoke with them again about having others try the website and provide feedback. We also informed Holly that while we will attempt to make changes to the website as easy as possible there will be a wiki for her to use if need be. 
