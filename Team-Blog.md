@@ -54,9 +54,17 @@ Then, I quickly showed her how to log in to the Azure management portal (providi
 The group also discussed some confusion we still had about how individuals would be registered for the Bowling event (both with companies and separate).  After some discussion, we were able to get a better understanding of the requirements.  We're currently in a good position to begin refining our prototypes and integrating them together (for our next demonstration).
 
 <hr>
-<h2>1/9/15</h2>
-<i>Topic: Client meeting 12/19/2015.</i>
+<h2>1/9/16</h2>
+<i>Topic: Client meeting 12/18/2015.</i>
 
 Our last client meeting was the Friday before Christmas break, in the library conference room.  Holly was present with all members of our group, although Lindsey was unavailable. This meeting was relatively short as we were all eager for break to begin. During this meeting we demo-ed to Holly how some of the previously shown mock-ups were now being linked together. We also discussed possible participants for testing. She informed us that she would probably be able to find some others around the office to walk through the website and give us feedback. 
 
 The final point of the meeting was attempting to scheduled the next. Our meeting times are getting a little erratic and change fairly often due conflicts in everyone's calendar, with the close breaks not helping the situation. As of right now we are schedule for out next meeting with Holly on January 14. Our current plans for that meeting are to be able to show creating new users, logging in, and a more linked together/completed forums system. 
+
+<hr>
+<h2>1/9/15</h2>
+<i>Topic: Client meeting 1/14/2016.</i>
+
+Our client meeting this week consisted of demo-ing the site to our clients. We showed the log in and sign up functionality as well working page navigation. They seemed pleased with the progress and we spoke with them again about having others try the website and provide feedback. We also informed Holly that while we will attempt to make changes to the website as easy as possible there will be a wiki for her to use if need be. 
+
+One concern that came up was a legal one. We are unsure if having a check box for being under the age of 18 and a parents electronic signature is allowed. This doesn't cause any functionality hurdles but rather a styling and book keeping problem. Now that the second quarter is half way finished we have decided to move to one week sprints rather than two to potentially increase our productivity. 
