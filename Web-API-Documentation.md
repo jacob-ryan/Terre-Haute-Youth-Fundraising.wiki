@@ -1,5 +1,16 @@
 The THYF application is exposed to external services (such as the browser interface) through a Web API.  Leveraging C# and Microsoft's WebAPI 2 framework, we can create a RESTful JSON service.  Details regarding available APIs are provided below.
 
+  * [User controller](https://github.com/jacob-ryan/Terre-Haute-Youth-Fundraising/wiki/Web-API-Documentation#user-controller)
+  * [Login controller](https://github.com/jacob-ryan/Terre-Haute-Youth-Fundraising/wiki/Web-API-Documentation#login-controller)
+  * [FrostyRegistration controller](https://github.com/jacob-ryan/Terre-Haute-Youth-Fundraising/wiki/Web-API-Documentation#frostyregistration-controller)
+  * [BFKSRegistration controller](https://github.com/jacob-ryan/Terre-Haute-Youth-Fundraising/wiki/Web-API-Documentation#bfksregistration-controller)
+
+### Web (JSON) models ###
+
+The schema / format of JSON models used by the web interface is not included here, because it would likely become outdated and confusing (missing fields or having incorrect names).  However, it is easy to look them up directly in the C# solution.  In Visual Studio, expand the THYF Web Models project, open the Models folder, and open the appropriate class.  The models referenced throughout this documentation have the same name (e.g. WebUser corresponds to WebUser.cs).
+
+***
+
 ### `User` controller ###
   * `GET /api/User`
     <br>
