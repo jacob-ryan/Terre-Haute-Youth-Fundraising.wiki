@@ -68,8 +68,34 @@ The THYF application is exposed to external services (such as the browser interf
 
 ### `FrostyRegistration` controller ###
   * `GET /api/FrostyRegistration`
+    <br>
+    This allows you to view all Frosty 5K registrations (requires "admin" user type).
+    <br>
+    _Parameter data:_ `None`
+    <br>
+    _Returns:_ `WebFrostyRegistration[] - all registrations`
+
   * `POST /api/FrostyRegistration`
+    <br>
+    This allows you to register for the Frosty 5K event with the provided information.
+    <br>
+    _Parameter data:_ `WebFrostyRegistration - registration information`
+    <br>
+    _Returns:_ `int - ID`
 
 ### `BFKSRegistration` controller ###
   * `GET /api/BFKSRegistration`
+    <br>
+    This allows you to view all Bowl for Kids' Sake (BFKS) registrations (requires "admin" user type).
+    <br>
+    _Parameter data:_ `None`
+    <br>
+    _Returns:_ `WebBFKSRegistration[] - all registrations`
+
   * `POST /api/BFKSRegistration`
+    <br>
+    This allows you to register for the Bowl for Kids' Sake (BFKS) event with the provided information.
+    <br>
+    _Parameter data:_ `WebBFKSRegistration - registration information`
+    <br>
+    _Returns:_ `int - ID`
